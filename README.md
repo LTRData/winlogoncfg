@@ -4,6 +4,10 @@ A native Windows GUI for viewing and editing selected Winlogon registry settings
 
 This is a historical tool with documentation from 2005–2007, written around Windows NT, 2000, XP and Server 2003. The source and makefile also contain ARM64 build paths, but this does not establish that every setting works on current Windows versions. The original help describes the behavior of those older systems.
 
+**Legacy application.** winlogoncfg was designed for older Windows logon and registry behavior and has significant limitations on modern Windows. It does not account for current policy locations, logon mechanisms or credential protection requirements. The ability to build the executable or save registry values does not establish that the settings are supported or effective. Retained for historical use and maintenance; it is not recommended as a general modern Windows logon configuration tool.
+
+Development guidance: [AGENTS.md](AGENTS.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Settings
 
 The application reads and writes values under:
